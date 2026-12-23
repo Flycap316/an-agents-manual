@@ -17,7 +17,7 @@ The manual is a folder of Markdown files. Where you work on it and where you hos
 
 The working home is Obsidian — the author's source of truth, where he and his team work from — because he loves Markdown: he can read his documents easily and edit them easily, and swap into raw Markdown when he wants to work in it directly, which his nerdy ass does on occasion. You do not need Obsidian for your working home. Google Drive, Microsoft OneDrive, or a plain folder on your own computer all work.
 
-But the manual itself is **hosted on GitHub, in a private repo** — deliberately away from the place where changes are being made constantly. The vault is where the work churns; the repo is the issued copy, stable, the one agents are pointed at. Hold that line in your own setup, wherever you choose to host: **a private repo, and the same level of security, no matter where you choose to host yours.**
+But the manual itself is **hosted on GitHub, in a private repo** — deliberately away from the place where changes are being made constantly. The vault is where the work churns; the repo is the issued copy, stable, the one agents are pointed at. Hold that line in your own setup: **wherever you host yours, keep it in a private repo, with the same level of security.**
 
 There is exactly one hard gate: **your agent has to be able to connect to it** — get in, read it, write to it, make changes, and function in it. If your agent can do that where your manual is hosted, that place can be used.
 
