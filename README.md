@@ -11,6 +11,18 @@ Two ways:
 1. **The quiz (recommended).** Open [QUIZ-PROMPT.md](QUIZ-PROMPT.md), paste the prompt to your own agent, and let the agent interview you. It asks the questions section by section, writes your answers into the right files, and shows you the finished manual before anything is final. The manual builds itself through the agent — which is the whole idea.
 2. **By hand.** Every blank is marked `[like this]`. Each field carries a one-line note on what belongs there. Work top to bottom; the files are numbered in reading order.
 
+## Where the manual lives
+
+The manual is a folder of Markdown files. Where the folder lives is your call.
+
+The original lives in Obsidian, because its author loves Markdown: he can read his documents easily and edit them easily, and swap into raw Markdown when he wants to work in it directly — which his nerdy ass does on occasion. You do not need Obsidian. Google Drive, Microsoft OneDrive, or a plain folder on your own computer all work.
+
+There is exactly one hard gate: **your agent has to be able to connect to it** — get in, read it, write to it, make changes, and function in it. If your agent can do that where your folder lives, that place can be used.
+
+Why Markdown, from a man whose first preference was HTML: HTML is dynamic and can convey a great deal, and for files that need that, it still wins. Most files don't need to convey that much. Markdown is HTML's text-formatting essence with the machinery stripped off — readable as plain text, editable anywhere, near-universal — and when the thinking in a Markdown file is done properly, it becomes a web page without you ever touching HTML.
+
+This works with any agent. And if you don't use agents at all — if you're a good old chatbox-type AI user — do it anyway. One folder that says who you are, how you work, and what you're building, handed to the chat when you start, will make your life easier. Recommended regardless.
+
 ## Files
 
 Read in order. 00 is the protocol every job runs under; 01–03 are the brief it runs on.
